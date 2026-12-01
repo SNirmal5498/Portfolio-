@@ -6,7 +6,7 @@ Welcome to my personal portfolio! This project showcases my journey as a Compute
 
 ## 🌐 Live Portfolio
 
-- **Portfolio:** [Add your deployed portfolio URL]
+- **Portfolio:** https://nirmal-s-portfolio.netlify.app/
 - **GitHub:** [SNirmal5498](https://github.com/SNirmal5498)
 - **LinkedIn:** [nirmals15](https://www.linkedin.com/in/nirmals15/)
 - **LeetCode:** [Nirmal_5498](https://leetcode.com/u/Nirmal_5498/)
