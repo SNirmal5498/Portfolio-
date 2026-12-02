@@ -142,19 +142,30 @@ export function ProjectModal({
                     </div>
 
                     <div className="flex flex-col gap-2.5">
-                      <a
-                        href={selectedProject.githubUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="group inline-flex items-center justify-center gap-2 rounded-[4px] bg-[#2557D6] px-4 py-2.5 text-[11px] font-semibold tracking-[0.12em] text-white uppercase transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#1D46B3]"
-                      >
-                        <Github className="h-3.5 w-3.5" aria-hidden="true" />
-                        <span>VIEW ON GITHUB</span>
-                        <ArrowUpRight
-                          className="h-3.5 w-3.5 transition-transform duration-150 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
-                          aria-hidden="true"
-                        />
-                      </a>
+                      {selectedProject.githubUrl ? (
+                        <a
+                          href={selectedProject.githubUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="group inline-flex items-center justify-center gap-2 rounded-[4px] bg-[#2557D6] px-4 py-2.5 text-[11px] font-semibold tracking-[0.12em] text-white uppercase transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#1D46B3]"
+                        >
+                          <Github className="h-3.5 w-3.5" aria-hidden="true" />
+                          <span>VIEW ON GITHUB</span>
+                          <ArrowUpRight
+                            className="h-3.5 w-3.5 transition-transform duration-150 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                            aria-hidden="true"
+                          />
+                        </a>
+                      ) : (
+                        <button
+                          type="button"
+                          disabled
+                          className="inline-flex cursor-not-allowed items-center justify-center gap-2 rounded-[4px] border border-[#1B1E23]/12 bg-[#E9ECEF] px-4 py-2.5 text-[11px] font-semibold tracking-[0.12em] text-[#6B7280] uppercase dark:border-white/10 dark:bg-[#242830] dark:text-[#9CA3AF]"
+                        >
+                          <Github className="h-3.5 w-3.5" aria-hidden="true" />
+                          <span>Repository Coming Soon</span>
+                        </button>
+                      )}
                       <button
                         type="button"
                         onClick={onContactClick}

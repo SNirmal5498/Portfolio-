@@ -151,19 +151,29 @@ export function WorkPage({ onSelectProject, onContactClick }: WorkPageProps) {
                       />
                     </button>
 
-                    <a
-                      href={project.githubUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="group/gh inline-flex items-center gap-1.5 text-[11.5px] font-semibold text-[#4B515C] transition-colors hover:text-[#1B1E23] dark:text-[#9CA3AF] dark:hover:text-white"
-                    >
-                      <Github className="h-3.5 w-3.5" aria-hidden="true" />
-                      <span>GitHub</span>
-                      <ArrowUpRight
-                        className="h-3.5 w-3.5 transition-transform duration-150 group-hover/gh:translate-x-0.5 group-hover/gh:-translate-y-0.5"
-                        aria-hidden="true"
-                      />
-                    </a>
+                    {project.githubUrl ? (
+                      <a
+                        href={project.githubUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="group/gh inline-flex items-center gap-1.5 text-[11.5px] font-semibold text-[#4B515C] transition-colors hover:text-[#1B1E23] dark:text-[#9CA3AF] dark:hover:text-white"
+                      >
+                        <Github className="h-3.5 w-3.5" aria-hidden="true" />
+                        <span>GitHub</span>
+                        <ArrowUpRight
+                          className="h-3.5 w-3.5 transition-transform duration-150 group-hover/gh:translate-x-0.5 group-hover/gh:-translate-y-0.5"
+                          aria-hidden="true"
+                        />
+                      </a>
+                    ) : (
+                      <span
+                        aria-disabled="true"
+                        className="inline-flex cursor-not-allowed items-center gap-1.5 text-[11.5px] font-medium text-[#7C838F] dark:text-[#6B7280]"
+                      >
+                        <Github className="h-3.5 w-3.5" aria-hidden="true" />
+                        <span>Repository Coming Soon</span>
+                      </span>
+                    )}
                   </div>
                 </div>
               </motion.article>

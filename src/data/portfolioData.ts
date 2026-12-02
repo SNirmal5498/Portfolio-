@@ -20,7 +20,7 @@ export interface ProjectItem {
   overview: string;
   highlights: string[];
   technologies: string[];
-  githubUrl: string;
+  githubUrl?: string;
 }
 
 export interface ServiceItem {
@@ -131,7 +131,7 @@ export const FEATURED_PROJECTS: ProjectItem[] = [
       'Responsive, accessible frontend interface tailored for everyday users across devices.',
     ],
     technologies: ['React', 'Node.js', 'Express.js', 'MongoDB', 'Tailwind CSS'],
-    githubUrl: 'https://github.com/SNirmal5498',
+    githubUrl: 'https://github.com/SNirmal5498/MEDIBRIDGE',
   },
   {
     id: 'localhub',
@@ -149,7 +149,7 @@ export const FEATURED_PROJECTS: ProjectItem[] = [
       'Clean editorial layout focused on readability, speed, and mobile usability.',
     ],
     technologies: ['React', 'JavaScript', 'Node.js', 'PostgreSQL', 'Tailwind CSS'],
-    githubUrl: 'https://github.com/SNirmal5498',
+    githubUrl: 'https://github.com/SNirmal5498/LocalHub',
   },
   {
     id: 'oceanpredict',
@@ -168,7 +168,7 @@ export const FEATURED_PROJECTS: ProjectItem[] = [
       'Modular API architecture separating model inference from frontend visualization.',
     ],
     technologies: ['Python', 'Machine Learning', 'React', 'REST APIs', 'Docker'],
-    githubUrl: 'https://github.com/SNirmal5498',
+    githubUrl: 'https://github.com/SNirmal5498/OceanPredict',
   },
   {
     id: 'cloudthreatdetection',
@@ -186,7 +186,6 @@ export const FEATURED_PROJECTS: ProjectItem[] = [
       'Containerized workflow supporting reproducible testing and streamlined deployment.',
     ],
     technologies: ['Python', 'Machine Learning', 'Java', 'Docker', 'GitHub Actions'],
-    githubUrl: 'https://github.com/SNirmal5498',
   },
 ];
 
